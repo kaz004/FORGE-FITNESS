@@ -1,7 +1,11 @@
 # Forge Fitness
 
-A one-page site for a gym: features, membership plans, class and equipment stats, testimonials,
-an animated ocean you can interact with, and a contact section. It is front end only.
+![Forge Fitness home page with a loaded barbell](docs/screenshot.jpg)
+
+A one-page demo site for a gym. You can book a class on the board, compare memberships and see the
+quietest time to train. The gym, members and figures are made up, and nothing is sent anywhere.
+
+Plate colours follow competition plates: they mark how hard a class is and how much each membership loads.
 
 ## Run it
 
@@ -15,7 +19,7 @@ Requires Node.js 20.19+.
 
 ## Built with
 
-Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 3, shadcn/ui, Radix UI and Framer Motion.
+Next.js 15 (App Router), React 19, TypeScript and Tailwind CSS 3. The barbell is a small SVG component.
 
 ## Licence
 
